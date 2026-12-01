@@ -1,0 +1,8 @@
+{
+  "name": "Remix Rota Brasil: Caminhoneiro",
+  "description": "Simulador 3D completo de caminhão nas rodovias brasileiras com radares eletrônicos, placas de trânsito CTB e condições climáticas dinâmicas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
